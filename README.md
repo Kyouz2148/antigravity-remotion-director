@@ -4,7 +4,7 @@
   <img src="./assets/remotion.svg" alt="Remotion" width="76" />
 </p>
 
-<h1 align="center">Remotion Studio MCP Pro — Plugin &amp; Skill para Antigravity</h1>
+<h1 align="center">Antigravity Remotion Director</h1>
 
 <p align="center">
   Suite completa para editar vídeos com IA no <strong>Remotion Studio</strong> via <strong>Streamable HTTP MCP</strong>: corte automático de silêncios com FFmpeg, legendas via Whisper, transições, zoom de foco, ducking de áudio, presets minimalistas, gerador de thumbnail, renderização assíncrona em fila e conversão direta para <code>.tsx</code> editável.
@@ -50,7 +50,7 @@ flowchart LR
 ## Estrutura do Repositório
 
 ```text
-remotion-studio-mcp-pro/
+antigravity-remotion-director/
 ├── .github/workflows/ci.yml        # Validação automática (Node 22)
 ├── assets/                         # Logos e badges em SVG
 ├── mcp-server/                     # Servidor MCP Streamable HTTP (v3.0.0)
