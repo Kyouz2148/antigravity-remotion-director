@@ -1,0 +1,18 @@
+{
+  "name": "remotion-studio-mcp",
+  "version": "3.0.0",
+  "description": "Streamable HTTP MCP server for AI-powered Remotion Studio editing, silence trimming, Whisper captions, presets, thumbnails, and async rendering",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "check": "node --check src/server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.25.0"
+  }
+}
