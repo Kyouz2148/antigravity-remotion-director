@@ -20,7 +20,7 @@
 
 ---
 
-## Novidades da versão Pro (v3.0.0)
+## Recursos Principais
 
 - **Corte automático de silêncios (`auto_trim_silence`):** analisa pausas com `ffmpeg silencedetect` no SSD do servidor e gera os clipes cortados automaticamente (com transições opcionais `fade`, `slide-left`, `slide-up`, `zoom`).
 - **Legendas automáticas com Whisper (`transcribe_video` + `upsert_caption`):** integração com `@remotion/install-whisper-cpp` para transcrever fala e posicionar legendas minimalistas sincronizadas na timeline.
@@ -37,7 +37,7 @@
 
 ```mermaid
 flowchart LR
-    A["Antigravity (Plugin + Skill + Regras)"] -->|Streamable HTTP POST /mcp + Bearer Auth| B["remotion-studio-mcp v3.0.0"]
+    A["Antigravity (Plugin + Skill + Regras)"] -->|Streamable HTTP POST /mcp + Bearer Auth| B["remotion-studio-mcp"]
     B -->|TSX / Root.tsx / timeline.json / bake| C["Remotion Studio (npm run dev)"]
     B -->|ffprobe / silencedetect / frames| D["Mídias em studio/public/"]
     B -->|Whisper.cpp| E["Legendas Sincronizadas"]
@@ -53,7 +53,7 @@ flowchart LR
 antigravity-remotion-director/
 ├── .github/workflows/ci.yml        # Validação automática (Node 22)
 ├── assets/                         # Logos e badges em SVG
-├── mcp-server/                     # Servidor MCP Streamable HTTP (v3.0.0)
+├── mcp-server/                     # Servidor MCP Streamable HTTP
 │   ├── package.json
 │   ├── .env.example
 │   └── src/
